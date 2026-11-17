@@ -2,7 +2,7 @@
 
 Semua diagram di bawah dapat dirender langsung di GitHub, VS Code, Obsidian, atau
 [Mermaid Live Editor](https://mermaid.live). Sumber draw.io tersedia di folder
-`docs/drawio/` untuk versi yang dapat diedit secara visual.
+`Diagram/` untuk versi yang dapat diedit secara visual.
 
 ---
 
@@ -40,7 +40,7 @@ Dekomposisi proses `0` menjadi tujuh proses utama dan empat penyimpanan data:
 
 > Mermaid menata posisi simpul secara otomatis, sehingga urutan angka proses tidak
 > selalu kiri ke kanan. Untuk tata letak yang terkontrol dan siap cetak, gunakan
-> `docs/drawio/02-dfd-level-0.drawio` atau halaman **DFD Level 0** pada file
+> `Diagram/02-dfd-level-0.drawio` atau halaman **DFD Level 0** pada file
 > `EventSphere-semua-diagram.drawio`.
 
 ```mermaid

@@ -10,7 +10,7 @@ Katalog event, pendaftaran online, tiket digital, dan dasbor pengelolaan event d
 
 </div>
 
-![Beranda EventSphere](docs/screenshots/01-beranda.png)
+![Beranda EventSphere](RPL2_2026_ErrorWeb_EventSphere/03_Desain_UI_UX/Screenshot/01-beranda.png)
 
 ## Tentang Proyek
 
@@ -24,7 +24,7 @@ Aplikasi dibangun dengan Laravel 13 dan Tailwind CSS 4, menggunakan tema gelap
 
 | Katalog Event | Detail Event |
 | --- | --- |
-| ![Katalog event](docs/screenshots/02-katalog-event.png) | ![Detail event](docs/screenshots/03-detail-event.png) |
+| ![Katalog event](RPL2_2026_ErrorWeb_EventSphere/03_Desain_UI_UX/Screenshot/02-katalog-event.png) | ![Detail event](RPL2_2026_ErrorWeb_EventSphere/03_Desain_UI_UX/Screenshot/03-detail-event.png) |
 
 ## Peran Pengguna
 
@@ -144,15 +144,14 @@ database/
 ├── factories/
 ├── migrations/
 └── seeders/                  # Data demo siap pakai
-docs/
-├── analisis-kebutuhan.md
-├── rancangan-sistem.md       # Arsitektur, basis data, proses, keamanan
-├── pengembangan-aplikasi.md  # Implementasi, tantangan, deployment
-├── pengujian.md              # Skenario dan hasil pengujian
-├── diagram-mermaid.md
-├── drawio/                   # Sumber diagram yang dapat diedit
-├── images/                   # Wireframe 24 halaman
-└── screenshots/              # Tangkapan layar aplikasi
+RPL2_2026_ErrorWeb_EventSphere/
+├── 01_Analisis_Kebutuhan/    # Latar belakang, kebutuhan, SRS
+├── 02_Rancangan_Sistem/      # Rancangan, diagram DFD/ERD/UML
+├── 03_Desain_UI_UX/          # Wireframe dan screenshot
+├── 04_Pengembangan_Aplikasi/ # Tautan repositori GitHub
+├── 05_Pengujian_Sistem/      # Laporan black box testing
+├── 06_Aplikasi_Final/        # Tautan aplikasi hosting
+└── 07_Laporan_Akhir/         # Laporan akhir
 resources/
 ├── css/app.css               # Design system Midnight Gold
 └── views/                    # Blade per peran
@@ -164,13 +163,14 @@ tests/Feature/
 
 | Tahapan | Dokumen |
 | --- | --- |
-| Analisis kebutuhan | [docs/analisis-kebutuhan.md](docs/analisis-kebutuhan.md) |
-| Rancangan sistem | [docs/rancangan-sistem.md](docs/rancangan-sistem.md) · [PDF](docs/rancangan-sistem.pdf) |
-| Pengembangan aplikasi | [docs/pengembangan-aplikasi.md](docs/pengembangan-aplikasi.md) · [PDF](docs/pengembangan-aplikasi.pdf) |
-| Diagram sistem | [docs/diagram-mermaid.md](docs/diagram-mermaid.md), [docs/drawio](docs/drawio) |
-| Desain UI/UX | [DESIGN.md](DESIGN.md), [docs/images/sketsa-ui.svg](docs/images/sketsa-ui.svg), [docs/images](docs/images) |
-| Pengujian sistem | [docs/pengujian.md](docs/pengujian.md) · [PDF](docs/pengujian.pdf) |
-| Tangkapan layar | [docs/screenshots](docs/screenshots) |
+| Analisis kebutuhan | [01_Analisis_Kebutuhan/analisis-kebutuhan.md](RPL2_2026_ErrorWeb_EventSphere/01_Analisis_Kebutuhan/analisis-kebutuhan.md) |
+| Rancangan sistem | [02_Rancangan_Sistem/rancangan-sistem.md](RPL2_2026_ErrorWeb_EventSphere/02_Rancangan_Sistem/rancangan-sistem.md) · [PDF](RPL2_2026_ErrorWeb_EventSphere/02_Rancangan_Sistem/rancangan-sistem.pdf) |
+| Pengembangan aplikasi | [github.com/si-oss08/event-sphere](https://github.com/si-oss08/event-sphere) |
+| Diagram sistem | [diagram-mermaid.md](RPL2_2026_ErrorWeb_EventSphere/02_Rancangan_Sistem/diagram-mermaid.md), [Diagram](RPL2_2026_ErrorWeb_EventSphere/02_Rancangan_Sistem/Diagram) |
+| Desain UI/UX | [DESIGN.md](DESIGN.md), [Wireframe](RPL2_2026_ErrorWeb_EventSphere/03_Desain_UI_UX/Wireframe), [Screenshot](RPL2_2026_ErrorWeb_EventSphere/03_Desain_UI_UX/Screenshot) |
+| Pengujian sistem | [05_Pengujian_Sistem/laporan-pengujian.md](RPL2_2026_ErrorWeb_EventSphere/05_Pengujian_Sistem/laporan-pengujian.md) · [PDF](RPL2_2026_ErrorWeb_EventSphere/05_Pengujian_Sistem/laporan-pengujian.pdf) |
+| Aplikasi final | [06_Aplikasi_Final/README.md](RPL2_2026_ErrorWeb_EventSphere/06_Aplikasi_Final/README.md) |
+| Laporan akhir | [07_Laporan_Akhir/laporan-akhir.md](RPL2_2026_ErrorWeb_EventSphere/07_Laporan_Akhir/laporan-akhir.md) · [PDF](RPL2_2026_ErrorWeb_EventSphere/07_Laporan_Akhir/laporan-akhir.pdf) |
 
 ## Tim
 

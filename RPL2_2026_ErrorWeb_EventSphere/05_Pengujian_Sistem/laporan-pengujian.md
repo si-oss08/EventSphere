@@ -376,11 +376,15 @@ keterbatasan yang sudah diketahui dan tercatat pada dokumen analisis kebutuhan.
 
 | No | Berkas | Halaman |
 | ---: | --- | --- |
-| 1 | `docs/screenshots/01-beranda.png` | Beranda publik |
-| 2 | `docs/screenshots/02-katalog-event.png` | Katalog dan filter event |
-| 3 | `docs/screenshots/03-detail-event.png` | Detail event |
-| 4 | `docs/screenshots/04-login.png` | Halaman login |
-| 5 | `docs/screenshots/05-register.png` | Halaman registrasi |
+| 1 | `../03_Desain_UI_UX/Screenshot/01-beranda.png` | Beranda publik |
+| 2 | `../03_Desain_UI_UX/Screenshot/02-katalog-event.png` | Katalog dan filter event |
+| 3 | `../03_Desain_UI_UX/Screenshot/03-detail-event.png` | Detail event |
+| 4 | `../03_Desain_UI_UX/Screenshot/04-login.png` | Halaman login |
+| 5 | `../03_Desain_UI_UX/Screenshot/05-register.png` | Halaman registrasi |
+
+Bukti pengujian disajikan dalam bentuk laporan dan tangkapan layar. Video demonstrasi tidak
+disertakan sesuai kesepakatan kelompok; seluruh bukti dapat direproduksi dengan perintah
+pada bagian 12.3.
 
 ### 12.2 Berkas Test
 

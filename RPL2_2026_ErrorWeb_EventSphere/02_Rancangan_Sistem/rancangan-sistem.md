@@ -11,7 +11,7 @@
 | Versi dokumen | 1.0 |
 | Tanggal | 17 November 2026 |
 | Status | Final |
-| Referensi | `docs/analisis-kebutuhan.md`, `docs/diagram-mermaid.md`, `docs/drawio/` |
+| Referensi | `../01_Analisis_Kebutuhan/analisis-kebutuhan.md`, `diagram-mermaid.md`, `Diagram/` |
 
 ---
 
@@ -38,11 +38,11 @@ dan penghubung antara analisis kebutuhan dengan kode aplikasi.
 
 | Dokumen | Isi |
 | --- | --- |
-| `docs/analisis-kebutuhan.md` | 32 kebutuhan fungsional, 11 non-fungsional, 14 aturan bisnis |
-| `docs/diagram-mermaid.md` | DFD konteks, DFD level 0, ERD, use case, class, activity diagram |
-| `docs/drawio/` | Sumber diagram yang dapat diedit |
+| `../01_Analisis_Kebutuhan/analisis-kebutuhan.md` | 32 kebutuhan fungsional, 11 non-fungsional, 14 aturan bisnis |
+| `diagram-mermaid.md` | DFD konteks, DFD level 0, ERD, use case, class, activity diagram |
+| `Diagram/` | Sumber diagram yang dapat diedit |
 | `DESIGN.md` | Style guide *Midnight Gold* |
-| `docs/pengujian.md` | Rencana, skenario, dan hasil pengujian |
+| `../05_Pengujian_Sistem/laporan-pengujian.md` | Rencana, skenario, dan hasil pengujian |
 
 ---
 
@@ -574,7 +574,7 @@ Seluruh permukaan menggunakan sudut membulat kecil, border tipis, tanpa gradien 
 | Halaman error | 403 dan 404 kustom | `resources/views/errors` |
 
 **Keterbatasan yang diketahui:** belum ada *rate limiting* login, verifikasi email, reset
-kata sandi, dan pencatatan audit. Rencana penanganan ada pada `docs/pengujian.md`.
+kata sandi, dan pencatatan audit. Rencana penanganan ada pada `../05_Pengujian_Sistem/laporan-pengujian.md`.
 
 ---
 
@@ -637,4 +637,4 @@ aplikasi bersifat sementara. Konfigurasi disk perlu disesuaikan sebelum go-live.
 Rancangan ini menjadi acuan implementasi EventSphere. Seluruh keputusan teknis utama
 —arsitektur MVC, skema data, pembatasan peran, dan alur proses— telah dipetakan ke kode
 aplikasi dan dokumen pengujian. Perubahan rancangan di masa depan harus memperbarui
-dokumen ini beserta diagram pada `docs/diagram-mermaid.md`.
+dokumen ini beserta diagram pada `diagram-mermaid.md`.

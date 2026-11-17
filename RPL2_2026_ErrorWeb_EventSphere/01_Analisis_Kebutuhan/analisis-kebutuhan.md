@@ -1,6 +1,79 @@
 # Analisis Kebutuhan Sistem EventSphere
 
-## 1. Gambaran Umum
+**Sistem Informasi Penyelenggaraan Event Berbasis Web**
+
+| Atribut | Keterangan |
+| --- | --- |
+| Proyek | EventSphere |
+| Kelompok | ErrorWeb — Kelas 5.2 |
+| Penyusun | Ozra Ferdian (20105111054), Muhammed Ferdy (20105111058) |
+| Dosen Pengampu | Zikrul Khalid |
+| Versi dokumen | 1.0 |
+| Tanggal | 17 November 2026 |
+| Status | Final |
+
+---
+
+## 1. Pendahuluan
+
+### 1.1 Latar Belakang
+
+Penyelenggaraan event di lingkungan kampus dan komunitas masih banyak dilakukan secara
+manual: informasi disebarkan melalui pesan singkat atau media sosial, pendaftaran dicatat
+pada spreadsheet, dan kehadiran diverifikasi menggunakan daftar cetak. Cara tersebut
+menyulitkan peserta untuk menemukan event yang relevan, menyulitkan penyelenggara untuk
+memantau kuota dan pendaftar, serta menyulitkan administrator untuk memoderasi kegiatan.
+
+EventSphere dirancang sebagai sistem informasi penyelenggaraan event berbasis web yang
+menyatukan katalog event, pendaftaran online, tiket digital, pengelolaan event, verifikasi
+kehadiran, dan moderasi administrator dalam satu platform. Sistem dibangun sebagai proyek
+mata kuliah Rekayasa Perangkat Lunak 2 dengan menerapkan tahapan analisis kebutuhan,
+perancangan, implementasi, pengujian, dan deployment.
+
+### 1.2 Identifikasi Masalah
+
+| No | Masalah | Dampak | Kebutuhan terkait |
+| ---: | --- | --- | --- |
+| 1 | Informasi event tersebar di banyak kanal | Peserta melewatkan event yang sesuai minat | F-06, F-07, F-08 |
+| 2 | Pendaftaran dilakukan manual melalui pesan atau formulir kertas | Data ganda, rekap lambat, kuota tidak akurat | F-11, F-12, F-23 |
+| 3 | Tiket dan bukti pendaftaran tidak terpusat | Peserta kesulitan membuktikan pendaftaran | F-13, F-14 |
+| 4 | Kehadiran dicatat manual saat hari acara | Verifikasi lambat dan rawan kesalahan | F-24 |
+| 5 | Penyelenggara tidak memiliki dasbor pendaftar dan pendapatan | Pengambilan keputusan berbasis data sulit dilakukan | F-18, F-23, F-32 |
+| 6 | Tidak ada moderasi terpusat atas event, kategori, dan pengguna | Kualitas dan keamanan konten tidak terkendali | F-25 s.d. F-30 |
+| 7 | Hak akses tidak dibatasi secara jelas | Data antarperan berpotensi saling bocor | F-05, NF-01, NF-02 |
+
+### 1.3 Tujuan
+
+1. Membangun aplikasi web EventSphere yang mendukung katalog event, pendaftaran peserta,
+   tiket digital, pengelolaan event, verifikasi kehadiran, dan moderasi administrator.
+2. Menerapkan pembatasan akses berbasis peran dan kepemilikan data pada seluruh modul.
+3. Menyediakan dasbor dan laporan statistik per peran sebagai dasar pengambilan keputusan.
+4. Mendokumentasikan kebutuhan sistem dalam bentuk daftar kebutuhan fungsional,
+   non-fungsional, aturan bisnis, dan matriks keterlacakan yang dapat diuji.
+5. Menyelesaikan seluruh tahapan RPL 2 dari analisis hingga laporan akhir.
+
+### 1.4 Manfaat
+
+| Aktor | Manfaat |
+| --- | --- |
+| Pengunjung | Menemukan event melalui pencarian, filter kategori/kota, dan pengurutan yang relevan |
+| Peserta | Mendaftar online, memperoleh tiket digital, dan mengelola pendaftaran tanpa antrean manual |
+| Penyelenggara | Mengelola event, memantau pendaftar dan kuota, mencatat kehadiran, serta melihat pendapatan |
+| Administrator | Memoderasi event, mengelola kategori dan pengguna, serta memantau statistik global |
+| Akademik | Menjadi studi kasus penerapan SDLC, perancangan basis data, dan pengujian perangkat lunak |
+
+### 1.5 Ruang Lingkup
+
+| Termasuk | Tidak termasuk |
+| --- | --- |
+| Autentikasi, registrasi, logout, dan profil | Integrasi payment gateway dan status pembayaran |
+| Katalog, pencarian, filter, dan detail event | Pemindaian QR fisik dan aplikasi mobile |
+| Pendaftaran, tiket digital, pembatalan, aktivasi ulang | Verifikasi email dan notifikasi email transaksional |
+| CRUD event, daftar pendaftar, verifikasi kehadiran | Reset kata sandi dan pembatasan laju login |
+| Moderasi event, kategori, pengguna, pendaftaran | Ekspor laporan CSV/PDF |
+| Dasbor dan laporan pendapatan per peran | Uji beban dan uji penetrasi |
+
+### 1.6 Gambaran Umum Sistem
 
 EventSphere adalah sistem informasi penyelenggaraan event berbasis web yang menghubungkan
 peserta dengan penyelenggara event. Sistem menyediakan katalog event publik, pendaftaran
@@ -19,6 +92,21 @@ Berdasarkan implementasi pada aplikasi Laravel, sistem memiliki tiga peran pengg
 | Basis data | MySQL / SQLite (Eloquent ORM) |
 | Autentikasi | Session-based (Laravel Auth), role-based access control |
 | Bahasa antarmuka | Bahasa Indonesia |
+
+### 1.7 Pernyataan Kebutuhan (SRS)
+
+Dokumen ini berfungsi sebagai *Software Requirements Specification* (SRS) ringkas. Setiap
+kebutuhan diberi identitas unik agar dapat dirujuk pada rancangan, implementasi, dan
+pengujian.
+
+| Kelompok | Rentang ID | Jumlah | Bagian |
+| --- | --- | ---: | --- |
+| Kebutuhan fungsional | F-01 s.d. F-32 | 32 | Bagian 3 |
+| Kebutuhan non-fungsional | NF-01 s.d. NF-11 | 11 | Bagian 4 |
+| Aturan bisnis | BR-01 s.d. BR-14 | 14 | Bagian 5 |
+
+Keterlacakan setiap kebutuhan fungsional terhadap skenario pengujian tersedia pada
+`../05_Pengujian_Sistem/laporan-pengujian.md` bagian 7.
 
 ## 2. Aktor dan Hak Akses
 
