@@ -151,7 +151,7 @@ RPL2_2026_ErrorWeb_EventSphere/
 ├── 04_Pengembangan_Aplikasi/ # Tautan repositori GitHub
 ├── 05_Pengujian_Sistem/      # Laporan black box testing
 ├── 06_Aplikasi_Final/        # Tautan aplikasi hosting
-└── 07_Laporan_Akhir/         # Laporan akhir
+└── 07_Laporan_Akhir/         # Panduan penggunaan aplikasi
 resources/
 ├── css/app.css               # Design system Midnight Gold
 └── views/                    # Blade per peran
@@ -170,7 +170,7 @@ tests/Feature/
 | Desain UI/UX | [DESIGN.md](DESIGN.md), [Wireframe](RPL2_2026_ErrorWeb_EventSphere/03_Desain_UI_UX/Wireframe), [Screenshot](RPL2_2026_ErrorWeb_EventSphere/03_Desain_UI_UX/Screenshot) |
 | Pengujian sistem | [05_Pengujian_Sistem/laporan-pengujian.md](RPL2_2026_ErrorWeb_EventSphere/05_Pengujian_Sistem/laporan-pengujian.md) · [PDF](RPL2_2026_ErrorWeb_EventSphere/05_Pengujian_Sistem/laporan-pengujian.pdf) |
 | Aplikasi final | [06_Aplikasi_Final/README.md](RPL2_2026_ErrorWeb_EventSphere/06_Aplikasi_Final/README.md) |
-| Laporan akhir | [07_Laporan_Akhir/laporan-akhir.md](RPL2_2026_ErrorWeb_EventSphere/07_Laporan_Akhir/laporan-akhir.md) · [PDF](RPL2_2026_ErrorWeb_EventSphere/07_Laporan_Akhir/laporan-akhir.pdf) |
+| Panduan penggunaan | [07_Laporan_Akhir/panduan-penggunaan-aplikasi.md](RPL2_2026_ErrorWeb_EventSphere/07_Laporan_Akhir/panduan-penggunaan-aplikasi.md) · [PDF](RPL2_2026_ErrorWeb_EventSphere/07_Laporan_Akhir/panduan-penggunaan-aplikasi.pdf) |
 
 ## Tim
 

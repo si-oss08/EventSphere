@@ -19,7 +19,7 @@
 | `04_Pengembangan_Aplikasi` | Tautan repositori GitHub | Selesai |
 | `05_Pengujian_Sistem` | Laporan pengujian (Black Box Testing) dan hasil pengujian | Selesai |
 | `06_Aplikasi_Final` | Tautan aplikasi, akun demo, checklist hosting | Siap demo; URL publik menyusul |
-| `07_Laporan_Akhir` | Laporan lengkap PDF dan dokumentasi | Selesai (MD & PDF) |
+| `07_Laporan_Akhir` | Panduan penggunaan aplikasi untuk pengguna akhir | Selesai (MD & PDF) |
 
 ## Dokumen Utama
 
@@ -32,4 +32,4 @@
 | Pengembangan aplikasi | [GitHub](https://github.com/si-oss08/event-sphere) |
 | Pengujian sistem | [laporan-pengujian.md](05_Pengujian_Sistem/laporan-pengujian.md) · [PDF](05_Pengujian_Sistem/laporan-pengujian.pdf) |
 | Aplikasi final | [README](06_Aplikasi_Final/README.md) |
-| Laporan akhir | [laporan-akhir.md](07_Laporan_Akhir/laporan-akhir.md) · [PDF](07_Laporan_Akhir/laporan-akhir.pdf) |
+| Panduan penggunaan | [panduan-penggunaan-aplikasi.md](07_Laporan_Akhir/panduan-penggunaan-aplikasi.md) · [PDF](07_Laporan_Akhir/panduan-penggunaan-aplikasi.pdf) |

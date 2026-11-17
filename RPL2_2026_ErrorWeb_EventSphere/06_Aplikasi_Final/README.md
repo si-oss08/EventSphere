@@ -44,4 +44,4 @@ Data dibuat melalui `php artisan migrate --seed`.
 
 - Repositori: <https://github.com/si-oss08/event-sphere>
 - Laporan pengujian: `../05_Pengujian_Sistem/laporan-pengujian.md`
-- Laporan akhir: `../07_Laporan_Akhir/laporan-akhir.md`
+- Panduan penggunaan: `../07_Laporan_Akhir/panduan-penggunaan-aplikasi.md`
