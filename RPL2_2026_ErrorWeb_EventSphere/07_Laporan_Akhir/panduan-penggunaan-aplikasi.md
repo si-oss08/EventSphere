@@ -8,11 +8,11 @@
 | Kelompok | ErrorWeb — Kelas 5.2 |
 | Penyusun | Ozra Ferdian (20105111054), Muhammed Ferdy (20105111058) |
 | Dosen Pengampu | Zikrul Khalid |
-| Versi panduan | 1.0 |
-| Tanggal | 17 November 2026 |
+| Versi panduan | 1.1 |
+| Tanggal | 18 November 2026 |
 | Repositori | <https://github.com/si-oss08/event-sphere> |
 | URL lokal | <http://eventsphere.test> |
-| URL hosting | _diisi setelah proses hosting_ |
+| URL hosting | <https://eventkita.infinityfreeapp.com/> |
 
 ---
 
@@ -80,11 +80,11 @@ gelap *Midnight Gold*.
 
 | Lingkungan | Alamat |
 | --- | --- |
+| Hosting (publik) | <https://eventkita.infinityfreeapp.com/> |
 | Lokal (Laravel Herd) | <http://eventsphere.test> |
-| Hosting | _diisi setelah proses hosting kelompok_ |
 
-Buka alamat tersebut di browser. Halaman beranda akan menampilkan event unggulan, kategori,
-event mendatang, dan ringkasan statistik platform.
+Buka alamat hosting di browser. Halaman beranda akan menampilkan event unggulan, kategori,
+event mendatang, dan ringkasan statistik platform. Data demo sudah tersedia di server hosting.
 
 ## 2.2 Akun Demo
 
@@ -571,7 +571,7 @@ Wireframe 24 halaman tersedia pada `../03_Desain_UI_UX/Wireframe/`:
 
 - Repositori: <https://github.com/si-oss08/event-sphere>
 - Aplikasi lokal: <http://eventsphere.test>
-- Aplikasi publik: _diisi setelah hosting_
+- Aplikasi publik: <https://eventkita.infinityfreeapp.com/>
 - Laporan pengujian: `../05_Pengujian_Sistem/laporan-pengujian.md`
 - Dokumen rancangan: `../02_Rancangan_Sistem/rancangan-sistem.md`
 

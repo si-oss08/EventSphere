@@ -8,6 +8,7 @@
 | Anggota | Ozra Ferdian (20105111054), Muhammed Ferdy (20105111058) |
 | Dosen Pengampu | Zikrul Khalid |
 | Teknologi | Laravel 13.40.0, PHP 8.4, MySQL, Tailwind CSS |
+| Aplikasi publik | <https://eventkita.infinityfreeapp.com/> |
 
 ## Struktur Folder
 
@@ -18,7 +19,7 @@
 | `03_Desain_UI_UX` | Wireframe dan screenshot antarmuka | Selesai |
 | `04_Pengembangan_Aplikasi` | Tautan repositori GitHub | Selesai |
 | `05_Pengujian_Sistem` | Laporan pengujian (Black Box Testing) dan hasil pengujian | Selesai |
-| `06_Aplikasi_Final` | Tautan aplikasi, akun demo, checklist hosting | Siap demo; URL publik menyusul |
+| `06_Aplikasi_Final` | Tautan aplikasi, akun demo, checklist hosting | Aktif — <https://eventkita.infinityfreeapp.com/> |
 | `07_Laporan_Akhir` | Panduan penggunaan aplikasi untuk pengguna akhir | Selesai (MD & PDF) |
 
 ## Dokumen Utama
@@ -31,5 +32,5 @@
 | Desain UI/UX | [Wireframe](03_Desain_UI_UX/Wireframe) · [Screenshot](03_Desain_UI_UX/Screenshot) |
 | Pengembangan aplikasi | [GitHub](https://github.com/si-oss08/event-sphere) |
 | Pengujian sistem | [laporan-pengujian.md](05_Pengujian_Sistem/laporan-pengujian.md) · [PDF](05_Pengujian_Sistem/laporan-pengujian.pdf) |
-| Aplikasi final | [README](06_Aplikasi_Final/README.md) |
+| Aplikasi final | [Aplikasi publik](https://eventkita.infinityfreeapp.com/) · [README](06_Aplikasi_Final/README.md) |
 | Panduan penggunaan | [panduan-penggunaan-aplikasi.md](07_Laporan_Akhir/panduan-penggunaan-aplikasi.md) · [PDF](07_Laporan_Akhir/panduan-penggunaan-aplikasi.pdf) |
