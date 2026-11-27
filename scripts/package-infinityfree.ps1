@@ -29,7 +29,10 @@ param(
     [switch]$NoZip
 )
 
-$ErrorActionPreference = 'Stop'
+# Native tools (npm/composer/robocopy/tar) write progress to stderr. Keeping
+# 'Continue' here prevents PowerShell 5.1 from treating that output as fatal;
+# their exit codes are checked explicitly below.
+$ErrorActionPreference = 'Continue'
 
 $projectRoot = Split-Path -Parent $PSScriptRoot
 $parentRoot = Split-Path -Parent $projectRoot
@@ -39,7 +42,7 @@ if (-not $Destination) {
 }
 
 if (-not $ZipPath) {
-    $ZipPath = Join-Path $parentRoot 'eventsphere-infinityfree.zip'
+    $ZipPath = Join-Path $parentRoot 'eventsphere-deploy.zip'
 }
 
 if (-not (Test-Path (Join-Path $projectRoot 'artisan'))) {
