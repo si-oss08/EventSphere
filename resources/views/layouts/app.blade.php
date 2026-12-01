@@ -18,7 +18,7 @@
     {{-- Splash screen --}}
     <style>
         :root {
-            --bg: #040a18;
+            --bg: #09090b;
             --s: 1;
         }
 
@@ -34,8 +34,8 @@
             z-index: 9999;
             display: grid;
             place-items: center;
-            background: var(--bg);
-            color: #dfe6f5;
+            background: radial-gradient(circle at 50% 45%, rgba(251, 191, 36, .08), transparent 55%), var(--bg);
+            color: #fafafa;
             font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
             padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
             transition: opacity .3s ease, visibility .3s;
@@ -194,14 +194,14 @@
             let defs = `
                 <defs>
                     <linearGradient id="web" x1="0" y1="0" x2="1" y2="1">
-                        <stop offset="0" stop-color="#2f6bff"/><stop offset="1" stop-color="#35d3ff"/>
+                        <stop offset="0" stop-color="#fcd34d"/><stop offset="1" stop-color="#f59e0b"/>
                     </linearGradient>
                     <linearGradient id="bang" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0" stop-color="#ff8a3d"/><stop offset="1" stop-color="#ff3b4e"/>
+                        <stop offset="0" stop-color="#fcd34d"/><stop offset="1" stop-color="#f59e0b"/>
                     </linearGradient>
                     <radialGradient id="halo">
-                        <stop offset="0" stop-color="#ff4a3a" stop-opacity=".55"/>
-                        <stop offset="1" stop-color="#ff4a3a" stop-opacity="0"/>
+                        <stop offset="0" stop-color="#fbbf24" stop-opacity=".35"/>
+                        <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
                     </radialGradient>
                     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
                         <feGaussianBlur stdDeviation="7" result="b"/>
@@ -233,11 +233,11 @@
                     if (! show) return;
                     const [x, y] = pt(a, r);
                     const big = k >= 4;
-                    nodes += `<circle class="node" style="--d:${(.55 + k * .05 + rnd() * .2).toFixed(2)}s" cx="${f(x)}" cy="${f(y)}" r="${big ? 11 : 8}" fill="#4fe0ff"/>`;
+                    nodes += `<circle class="node" style="--d:${(.55 + k * .05 + rnd() * .2).toFixed(2)}s" cx="${f(x)}" cy="${f(y)}" r="${big ? 11 : 8}" fill="#fcd34d"/>`;
                 });
             });
 
-            /* Serpihan merah */
+            /* Serpihan emas */
             let shards = '';
             damaged.forEach(c => {
                 for (let n = 0; n < 40; n++) {
@@ -245,7 +245,7 @@
                     const r = 190 + Math.pow(rnd(), .8) * 250;
                     const [x, y] = pt(a, r);
                     const size = 7 + rnd() * 15;
-                    const col = ['#ff4d3d', '#ff7a33', '#e8303c', '#ff5a3d'][Math.floor(rnd() * 4)];
+                    const col = ['#fbbf24', '#f59e0b', '#fcd34d', '#d97706'][Math.floor(rnd() * 4)];
                     const tx = -Math.cos(a) * 70, ty = -Math.sin(a) * 70;
                     const ox = Math.cos(a) * (10 + rnd() * 26), oy = Math.sin(a) * (10 + rnd() * 26);
                     const sliver = rnd() > .82;

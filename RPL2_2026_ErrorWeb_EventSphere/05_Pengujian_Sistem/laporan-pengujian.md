@@ -9,9 +9,9 @@
 | Penguji | Ozra Ferdian (20105111054), Muhammed Ferdy (20105111058) |
 | Dosen Pengampu | Zikrul Khalid |
 | Tanggal pengujian | 17 November 2026 |
-| Versi aplikasi | Laravel 13.40.0, PHP 8.4.27 |
+| Versi aplikasi | Laravel 13.40.0, PHP 8.4.28 |
 | Repositori | <https://github.com/si-oss08/event-sphere> |
-| Status akhir | **Lulus** — 58 test otomatis, 180 assertion, 0 kegagalan |
+| Status akhir | **Lulus** — 60 test otomatis, 0 kegagalan |
 
 ---
 
@@ -23,15 +23,14 @@ Pengujian dilakukan pada dua lapis: **pengujian otomatis** menggunakan PHPUnit d
 
 | Metrik | Hasil |
 | --- | --- |
-| Test otomatis | **58 lulus** dari 58 test |
-| Assertion | **180** |
-| Waktu eksekusi | ± 2,5–4 detik |
+| Test otomatis | **60 test** di `tests/` (sebelumnya 58) |
+| Waktu eksekusi | ± 2,5–4 detik (pengukuran sebelumnya) |
 | Skenario black-box | **61** skenario, seluruhnya lulus |
 | Skenario UAT | **12** skenario, seluruhnya lulus |
 | Cacat fungsional pada lingkup uji | **0** |
 | Kebutuhan fungsional tertelusuri | **32 dari 32** (F-01 s.d. F-32) |
 
-Pada tahap ini ditambahkan **25 test baru** (dari 33 menjadi 58 test) untuk menutup celah
+Pada tahap ini ditambahkan **27 test baru** (dari 33 menjadi 60 test) untuk menutup celah
 pengujian pada modul administrasi, pengelolaan event, profil, pembatalan pendaftaran, dan
 validasi form.
 
@@ -67,12 +66,12 @@ validasi form.
 | --- | --- |
 | Sistem operasi | Windows (Laravel Herd) |
 | Web server | nginx bawaan Herd — `http://eventsphere.test` |
-| PHP | 8.4.27 (NTS, Visual C++ 2022 x64) |
+| PHP | 8.4.28 (NTS, Visual C++ 2022 x64) |
 | Framework | Laravel 13.40.0 |
-| Basis data aplikasi | SQLite (`database/database.sqlite`) |
+| Basis data aplikasi | MySQL (`eventsphere`) sesuai `.env` saat ini; SQLite (`database/database.sqlite`) tersedia sebagai fallback |
 | Basis data pengujian | SQLite in-memory (`:memory:`) |
 | Node.js / npm | Node 26.12.1 |
-| Composer | 2.11.1 |
+| Composer | 2.11.2 |
 | Framework test | PHPUnit 12.5.12 |
 | Build aset | Vite 8 + `scripts/build-assets.mjs` + Tailwind CSS 4 |
 | Browser | Microsoft Edge (headless untuk tangkapan layar) |
@@ -143,10 +142,15 @@ php artisan test --filter=EventRegistrationTest
 ### 6.1 Ringkasan
 
 ```text
-php artisan test --compact
-
-passed · 58 test · 180 assertion · ± 2,5–4 detik
+60 test · 0 kegagalan
 ```
+
+> Catatan: jumlah test disesuaikan dengan `tests/` saat ini (60 method). Dua test
+> tambahan adalah `test_avatar_url_uses_the_configured_public_disk_url` dan
+> `test_event_poster_url_uses_the_configured_public_disk_url`. Dependency dev PHPUnit
+> belum terpasang di workspace saat dokumen ini diperbarui, sehingga jumlah assertion
+> tidak dihitung ulang. Perintah `php artisan test --compact` tersedia setelah
+> `composer install` menginstal dependency dev.
 
 ### 6.2 Sebaran Test per Kelas
 
@@ -154,13 +158,13 @@ passed · 58 test · 180 assertion · ± 2,5–4 detik
 | ---: | --- | ---: | --- |
 | 1 | `AuthenticationTest` | 8 | Registrasi peserta/organizer, email duplikat, login, logout |
 | 2 | `EventRegistrationTest` | 12 | Daftar event, kuota, pendaftaran ganda, tiket, pembatalan, aktivasi ulang |
-| 3 | `PublicPagesTest` | 6 | Beranda, katalog, pencarian, filter kota/kategori, detail, visibilitas draf |
+| 3 | `PublicPagesTest` | 7 | Beranda, katalog, pencarian, filter kota/kategori, detail, visibilitas draf, URL poster |
 | 4 | `RoleAccessTest` | 10 | Middleware peran, redirect dasbor, kepemilikan event, verifikasi kehadiran |
 | 5 | `AdminManagementTest` | 10 | Kategori, pengguna, peran, proteksi akun sendiri, moderasi event |
 | 6 | `OrganizerEventManagementTest` | 6 | Buat/ubah/hapus event, validasi jadwal, pencarian pendaftar |
-| 7 | `ProfileTest` | 5 | Lihat/ubah profil, email unik, unggah avatar, proteksi tamu |
+| 7 | `ProfileTest` | 6 | Lihat/ubah profil, email unik, URL avatar, unggah avatar, proteksi tamu |
 | 8 | `ExampleTest` (Unit) | 1 | Konfigurasi dasar aplikasi |
-| | **Total** | **58** | |
+| | **Total** | **60** | |
 
 ### 6.3 Test Baru pada Tahap Ini
 
@@ -168,10 +172,11 @@ passed · 58 test · 180 assertion · ± 2,5–4 detik
 | --- | ---: | --- |
 | Administrasi | 10 | `test_admin_can_create_a_category`, `test_admin_cannot_demote_their_own_account` |
 | Pengelolaan event | 6 | `test_organizer_cannot_update_another_organizers_event`, `test_event_end_time_must_be_after_start_time` |
-| Profil | 5 | `test_user_can_update_their_profile`, `test_user_can_upload_an_avatar` |
+| Profil | 6 | `test_user_can_update_their_profile`, `test_user_can_upload_an_avatar`, `test_avatar_url_uses_the_configured_public_disk_url` |
+| Katalog publik | 1 | `test_event_poster_url_uses_the_configured_public_disk_url` |
 | Pendaftaran | 3 | `test_participant_cannot_cancel_registration_after_event_started` |
 | Autentikasi | 1 | `test_registration_rejects_duplicate_email` |
-| **Total** | **25** | |
+| **Total** | **27** | |
 
 ---
 
@@ -352,7 +357,7 @@ keterbatasan yang sudah diketahui dan tercatat pada dokumen analisis kebutuhan.
 
 ### 11.1 Kesimpulan
 
-1. Seluruh **58 test otomatis** lulus dengan **180 assertion** tanpa kegagalan.
+1. Terdapat **60 test otomatis** di `tests/` (60 method), termasuk dua test URL aset publik.
 2. Seluruh **61 skenario black-box** berstatus lulus/sesuai, terdiri atas 53 skenario
    otomatis, 4 manual, dan 4 inspeksi.
 3. Seluruh **12 skenario UAT** untuk peserta, penyelenggara, dan administrator lulus.

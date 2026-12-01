@@ -9,7 +9,7 @@
 | URL hosting | <https://eventkita.infinityfreeapp.com/> |
 | Repositori | <https://github.com/si-oss08/event-sphere> |
 | Branch | `main` |
-| Versi aplikasi | Laravel 13.40.0, PHP 8.4.27 |
+| Versi aplikasi | Laravel 13.40.0, PHP 8.4.28 |
 | Versi dokumen | 1.1 |
 | Tanggal | 18 November 2026 |
 

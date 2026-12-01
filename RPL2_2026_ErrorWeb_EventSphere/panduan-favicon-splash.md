@@ -46,10 +46,10 @@ Herd menyajikan sitenya otomatis, jadi tidak perlu menjalankan web server.
 <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
 ```
 
-### event-kita dan EventSphere
+### event-kita
 
-Folder sudah disalin ke `public/` masing-masing, tetapi tautannya **belum**
-dipasang. Tambahkan ini ke `<head>` pada `resources/views/layouts/app.blade.php`:
+Folder sudah disalin ke `public/`, tetapi tautannya **belum** dipasang. Tambahkan
+ini ke `<head>` pada `resources/views/layouts/app.blade.php`:
 
 ```html
 <link rel="icon" href="/favicon/favicon.ico" sizes="any">
@@ -58,8 +58,11 @@ dipasang. Tambahkan ini ke `<head>` pada `resources/views/layouts/app.blade.php`
 <link rel="manifest" href="/favicon/site.webmanifest">
 ```
 
-Untuk EventSphere, `public/favicon.ico` lama masih ada dan tidak dipakai setelah
-tautan di atas dipasang; boleh dihapus atau dibiarkan.
+### EventSphere
+
+Tautan di atas **sudah dipasang** di `<head>` `resources/views/layouts/app.blade.php`,
+termasuk `site.webmanifest`. `public/favicon.ico` lama tidak dipakai dan boleh
+dihapus atau dibiarkan.
 
 ## Memakai Splash
 
@@ -71,8 +74,9 @@ melewati lebih cepat.
 
 ### Opsi 2 — Splash di dalam aplikasi
 
-BattleArena memakai cara ini. Salin tiga bagian dari
-`resources/views/app.blade.php` ke layout proyek tujuan:
+EventSphere sudah memakai cara ini: ketiga bagian di bawah terpasang di
+`resources/views/layouts/app.blade.php`. Untuk proyek lain (misalnya BattleArena),
+salin tiga bagian dari `resources/views/app.blade.php` ke layout tujuan:
 
 1. Blok `<style>` bertanda `{{-- Splash screen --}}`.
 2. Blok `<script>` yang diawali `const DURATION = 2000;`.

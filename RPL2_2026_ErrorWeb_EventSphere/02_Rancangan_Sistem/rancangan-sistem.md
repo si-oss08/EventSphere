@@ -86,7 +86,7 @@ flowchart TB
         View["Blade View<br/>layout + komponen"]
     end
 
-    DB[("Basis data<br/>SQLite / MySQL")]
+    DB[("Basis data<br/>MySQL / SQLite")]
     Storage[("Storage publik<br/>poster · avatar")]
 
     Client -->|"HTTP request"| Router
@@ -157,8 +157,8 @@ sequenceDiagram
 | --- | --- | --- |
 | Web server | nginx Laravel Herd | Laravel Cloud |
 | PHP | 8.4 | 8.4 |
-| Basis data | SQLite | MySQL/PostgreSQL terkelola |
-| Cache/sesi | file | database/Redis |
+| Basis data | MySQL (`eventsphere`) | MySQL/PostgreSQL terkelola |
+| Cache/sesi | database | database/Redis |
 | Storage | disk `public` | object storage |
 | Build aset | `npm run build` | `npm ci && npm run build` |
 
@@ -286,7 +286,7 @@ erDiagram
 | `remember_token` | varchar | ya | - | Token *remember me* |
 | `role` | varchar | tidak | default `participant` | `admin`, `organizer`, `participant` |
 | `phone` | varchar(30) | ya | - | Nomor telepon |
-| `organization_name` | varchar(120) | ya | - | Wajib untuk organizer |
+| `organization_name` | varchar(255) | ya | - | Wajib untuk organizer |
 | `bio` | text | ya | - | Profil singkat |
 | `avatar_path` | varchar | ya | - | Path avatar di disk publik |
 | `created_at`, `updated_at` | datetime | ya | - | Timestamp |
@@ -299,7 +299,7 @@ erDiagram
 | `name` | varchar(80) | tidak | - | Nama kategori |
 | `slug` | varchar(255) | tidak | UNIQUE | URL kategori |
 | `description` | text | ya | - | Deskripsi |
-| `color` | varchar(7) | tidak | default `#6366f1` | Warna badge |
+| `color` | varchar(20) | tidak | default `#fbbf24` | Warna badge |
 | `icon` | varchar | ya | - | Ikon opsional |
 | `created_at`, `updated_at` | datetime | ya | - | Timestamp |
 
@@ -586,7 +586,7 @@ kata sandi, dan pencatatan audit. Rencana penanganan ada pada `../05_Pengujian_S
 flowchart LR
     B["Browser"] --> H["Laravel Herd<br/>nginx + PHP 8.4"]
     H --> L["Aplikasi Laravel"]
-    L --> S[("SQLite")]
+    L --> S[("MySQL")]
     L --> P[("public/storage")]
 ```
 
@@ -611,7 +611,7 @@ flowchart LR
 | Storage link | `php artisan storage:link` (lokal) |
 | Variabel wajib | `APP_ENV`, `APP_KEY`, `APP_URL`, `APP_DEBUG=false`, koneksi DB |
 | Mail | `MAIL_MAILER=log` (demo) atau SMTP produksi |
-| Queue | `sync` (belum ada job) |
+| Queue | `database` (belum ada job) |
 | Scheduler | Tidak ada task terjadwal |
 
 Pada Laravel Cloud, poster dan avatar harus disimpan di object storage karena filesystem
